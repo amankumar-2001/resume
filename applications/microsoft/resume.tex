@@ -1,0 +1,220 @@
+\documentclass[11pt, letterpaper]{extarticle}
+
+% Packages:
+\usepackage[
+    ignoreheadfoot, 
+    top=4 mm,
+    bottom=4 mm,
+    left=5.5 mm,
+    right=5.5 mm,
+    footskip=0 mm, 
+]{geometry} 
+\usepackage{titlesec} 
+\usepackage{ragged2e}
+\usepackage[none]{hyphenat}
+\usepackage{tabularx} 
+\usepackage{array} 
+\usepackage[dvipsnames]{xcolor} 
+\definecolor{primaryColor}{RGB}{0, 0, 0} 
+\usepackage{enumitem} 
+\usepackage{fontawesome5} 
+\usepackage{amsmath} 
+\usepackage[
+    pdftitle={Aman Kumar Resume},
+    pdfauthor={Aman Kumar},
+    pdfcreator={LaTeX with RenderCV},
+    colorlinks=true,
+    urlcolor=primaryColor
+]{hyperref} 
+\usepackage[pscoord]{eso-pic} 
+\usepackage{calc} 
+\usepackage{bookmark} 
+\usepackage{changepage} 
+\usepackage{paracol} 
+\usepackage{ifthen} 
+\usepackage{needspace} 
+\usepackage{iftex} 
+
+% Ensure that generate pdf is machine readable/ATS parsable:
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    \usepackage[T1]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+\fi
+
+\usepackage{charter}
+
+% Settings:
+\justifying
+\AtBeginEnvironment{adjustwidth}{\partopsep0pt} 
+\pagestyle{empty} 
+\setcounter{secnumdepth}{0} 
+\setlength{\parindent}{0pt} 
+\setlength{\emergencystretch}{4em}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\setlength{\topskip}{0pt} 
+\setlength{\columnsep}{0.15cm} 
+\pagenumbering{gobble} 
+\linespread{0.98}
+
+\titleformat{\section}{\needspace{2\baselineskip}\bfseries\normalsize}{}{0pt}{}[\vspace{0.5pt}\titlerule]
+
+\titlespacing{\section}{-1pt}{0.08 cm}{0.05 cm}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\small$\bullet$}}$} 
+\newenvironment{highlights}{
+    \begin{itemize}[
+        topsep=0.01 cm,
+        parsep=0pt,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=0 cm + 10pt
+    ]
+}{
+    \end{itemize}
+} 
+
+\newenvironment{onecolentry}{
+    \begin{adjustwidth}{0 cm + 0.00001 cm}{0 cm + 0.00001 cm}
+}{
+    \end{adjustwidth}
+} 
+
+\newenvironment{twocolentry}[2][]{
+    \onecolentry
+    \def\secondColumn{#2}
+    \setcolumnwidth{\fill, 4.5 cm}
+    \begin{paracol}{2}
+}{
+    \switchcolumn \raggedleft \secondColumn
+    \end{paracol}
+    \endonecolentry
+} 
+
+\newenvironment{header}{
+    \setlength{\topsep}{0pt}\par\kern\topsep\centering\linespread{1.05}
+}{
+    \par\kern\topsep
+} 
+
+\let\hrefWithoutArrow\href
+
+\begin{document}
+    \newcommand{\AND}{\unskip
+        \cleaders\copy\ANDbox\hskip\wd\ANDbox
+        \ignorespaces
+    }
+    \newsavebox\ANDbox
+    \sbox\ANDbox{$|$}
+
+    \begin{header}
+        \fontsize{22 pt}{22 pt}\selectfont Aman Kumar
+
+        \vspace{1 pt}
+        \normalsize
+        \mbox{\hrefWithoutArrow{tel:+918218276462}{\faPhone\hspace{0.2em}+91 8218276462}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{mailto:amankumar15m01@gmail.com}{\faEnvelope\hspace{0.2em}amankumar15m01@gmail.com}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{https://www.linkedin.com/in/aman-kumar-99b4b21a0/}{\faLinkedin\hspace{0.2em}Aman Kumar}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{https://github.com/amankumar-2001}{\faGithub\hspace{0.2em}amankumar-2001}}%
+    \end{header}
+
+    \vspace{-0.2 cm}
+
+    \section{Summary}
+    \begin{onecolentry}
+        \textbf{Software Engineer} with 2.5+ years building and operating production distributed systems in Go, Node.js/TypeScript, and SQL/NoSQL on GCP and AWS. Built ShareChat's AI platform from scratch, integrating \textbf{30+ models from 7 third-party vendors}, plus an LLM agent with spend caps and human approval. Strong in live-site reliability.
+    \end{onecolentry}
+
+    \section{Technical Skills}
+    \begin{onecolentry}
+        \textbf{Languages:} Go (Golang), C++, Python, TypeScript, JavaScript, SQL
+    \end{onecolentry}
+    \begin{onecolentry}
+        \textbf{Distributed Systems:} Microservices, REST APIs, Third-Party Integrations, Event-Driven, Job Queues, Idempotency, Gin
+    \end{onecolentry}
+    \begin{onecolentry}
+        \textbf{AI:} LLM Agents \& Tool Calling, Claude/Gemini APIs, LLM-as-Judge, Human-in-the-Loop, Claude Code, Copilot
+    \end{onecolentry}
+    \begin{onecolentry}
+        \textbf{Cloud \& Reliability:} GCP, AWS (SQS, Lambda, EC2), Docker, Kubernetes, PostgreSQL, MySQL, MongoDB, Redis, BigQuery, Prometheus, Grafana, Jenkins CI/CD, Incident Management \& RCA
+    \end{onecolentry}
+     \begin{onecolentry}
+        \textbf{Security \& Frontend:} AuthN/AuthZ, Token Rotation, Least Privilege, Rate Limiting, React, Next.js, React Native (Expo)
+    \end{onecolentry}
+
+    \section{Experience}
+    \begin{twocolentry}{April 2025 - Present} 
+    \textbf{SDE-1}, \href{https://www.linkedin.com/company/sharechat/}{ShareChat} -- Bengaluru, Karnataka
+    \end{twocolentry}
+    \vspace{0.05 cm}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item \textbf{AI Platform \& Vendor Integrations:} Built ShareChat's AI video/image generation platform from scratch in Go, integrating \textbf{30+ models from 7 third-party vendors} behind one API, owned end to end; serves \textbf{500--600 generations/day} at \textbf{95\% success}, scaled usage \textbf{2.4x} without re-architecture, and meters \textbf{\$2.7K+/week} of AI spend.
+            \item \textbf{Agentic AI with Guardrails:} Built a \textbf{19-tool} LLM agent (Claude, Gemini) that proposes cost-estimated generations for creator approval and checks outputs with a vision-LLM judge, under step limits and spend caps.
+            \item \textbf{Generation Pipeline \& LLM Infra:} Postgres job queue (SKIP LOCKED) with bounded concurrency, backoff retries, \textbf{28} failure codes, a stalled-job reaper, and idempotency keys; streamed LLM chat with context compaction at \textbf{175K tokens}, 1-hour prompt caching, and per-call cost logging.
+            \item \textbf{Live-Site Reliability:} Introduced fallbacks, retries, and circuit breakers and led incident response and RCAs, cutting target-system P99 latency by \textbf{60\%}.
+            \item \textbf{Payment Integration Migration:} Led migration of mission-critical payment integrations from legacy v1 to v2 microservices; enforced multi-tenant validations and transactional correctness to prevent data drift.
+            \item \textbf{Data Lifecycle \& Migration:} Managed database state and background sync for a large-scale migration of millions of profiles using idempotent batch routines to safeguard consistency; won the \textbf{\href{https://drive.google.com/file/d/1FOHJumoUjJBDf5vh6j29Qsov4uCIu1Ro/view?usp=sharing}{Power Player}} award.
+            \item \textbf{High-Throughput Services:} Built microservices handling millions of real-time events with high availability.
+            \item \textbf{Event-Driven Pipelines:} Async BigQuery event analytics with a Redis/Go deduplication engine.
+            \item \textbf{Identity \& Auth APIs:} Extended core authentication services to onboard a new application; built secure signup/login APIs and integrated OtpLess with automated fallback.
+            \item \textbf{AI-Assisted Engineering:} Write design docs and review code; use Claude Code and Copilot daily.
+            \item {Tech stack: \textbf{Go, Node.js, TypeScript, PostgreSQL, MySQL, MongoDB, Redis, BigQuery, Claude/Gemini APIs, GCP}}
+        \end{highlights}
+    \end{onecolentry}
+    
+    \vspace{0.05 cm}
+
+    \begin{twocolentry}{April 2024 – April 2025}
+    \textbf{SDE-1}, \href{https://www.linkedin.com/company/uolo/}{Uolo} -- Gurugram, Haryana
+    \end{twocolentry}
+    \vspace{0.05 cm}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item \textbf{Database Tuning:} Cut MongoDB aggregation latency by \textbf{95\%} (58s to 3s) via query optimization and indexing.
+            \item \textbf{Notifications:} Built a school-wide notification engine on \textbf{Amazon SQS}, offloading background work from API servers.
+            \item \textbf{Fees Reporting:} Built Fees-module reporting APIs with tuned SQL in Node.js, plus React/Next.js integrations.
+            \item {Tech stack: \textbf{Node.js, TypeScript, React, Next.js, AWS, Amazon SQS, SQL, MongoDB, Git, JIRA}}
+        \end{highlights}
+    \end{onecolentry}
+
+    \section{Projects}
+    \begin{twocolentry}{Oct 2026 – Present}
+    \textbf{\href{https://github.com/BloomHealthApp}{Bloom Health}} -- Offline-first habit tracker with AI chat \textbar{} \href{https://github.com/BloomHealthApp}{github.com/BloomHealthApp}
+    \end{twocolentry}
+    \vspace{0.05 cm}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item \textbf{Go Backend:} Built a Gin REST + sync API on MongoDB Atlas with passwordless OTP auth, refresh-token rotation with reuse detection, server-enforced owner/viewer access control, rate limiting, Wire DI, and race-tested CI.
+            \item \textbf{Offline-First Sync:} Expo/React Native app writes to SQLite first and syncs through a queue with stable operation IDs; idempotent push/pull with optimistic versions, conflict detection, last-write-wins daily logs, and tombstones.
+            \item \textbf{AI Companion \& Workers:} Served the ``Bloomy'' chat through a Go worker that leases queued turns from MongoDB with retries and calls an LLM (Groq), plus daily account-purge jobs; deployed on GCP via tag-based releases.
+            \item {Tech stack: \textbf{Go, Gin, MongoDB Atlas, TypeScript, Expo / React Native, SQLite, GCP}}
+        \end{highlights}
+    \end{onecolentry}
+
+    \section{Education}
+    \begin{twocolentry}{Oct 2020 – May 2024}
+    \textbf{B.Tech, Information Technology}, IET Lucknow -- GPA 8.5/10
+    \end{twocolentry}
+
+    \section{Achievements}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item \textbf{Competitive Coding:} Ranked \textbf{88th of 90,000+} in \href{https://drive.google.com/file/d/1Uq0hlzBOx3fmnQFqw7mXnZ5fT-cV4JKc/view}{\underline{IICC}} (AICTE); \href{https://leetcode.com/apcode15/}{\underline{LeetCode}} 1820 (top 7.6\%); \href{https://codeforces.com/profile/apcode15}{\underline{Codeforces}} Specialist.
+            \item \textbf{Problem Solving:} Ranked 14th in Scaler CodeDrift October 1.0; \href{https://www.codechef.com/users/apcode15}{\underline{CodeChef}} 5-star (peak rating: 2047); solved 2,000+ algorithmic problems.
+        \end{highlights}
+    \end{onecolentry}
+
+\end{document}

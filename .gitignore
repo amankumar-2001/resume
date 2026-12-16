@@ -1,13 +1,16 @@
-# LaTeX build artifacts
+# Generated
+output/
+.build/
 *.aux
 *.fdb_latexmk
 *.fls
 *.log
 *.out
 *.synctex.gz
-.latex-build/
+*.pdf
 
-# Generated resume PDF
-main.pdf
+# Personal
+private/
 
+# Local editor config
 .vscode/

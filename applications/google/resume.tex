@@ -58,7 +58,7 @@
 \setlength{\topskip}{0pt} 
 \setlength{\columnsep}{0.15cm} 
 \pagenumbering{gobble} 
-\linespread{0.9}
+\linespread{0.98}
 
 \titleformat{\section}{\needspace{2\baselineskip}\bfseries\normalsize}{}{0pt}{}[\vspace{0.5pt}\titlerule]
 
@@ -134,21 +134,21 @@
 
     \section{Summary}
     \begin{onecolentry}
-        \textbf{Backend Engineer} with 2+ years of experience building scalable backend services, event-driven pipelines, and distributed microservices. Experienced in Go, Node.js, TypeScript, Redis, SQL/NoSQL and cloud infrastructure. Delivered measurable gains in database performance, AI platform adoption, and reliability; also built an offline-first mobile product end-to-end.
+        \textbf{Software Engineer} with 2.5+ years designing, building, and operating production \textbf{distributed systems} in \textbf{Go}, Node.js/TypeScript, and SQL/NoSQL on \textbf{GCP} and \textbf{AWS}. Built ShareChat's in-house AI generation platform from scratch (\textbf{30+ models, 7 vendors}) and a guarded tool-calling LLM agent; led consistency-safe migrations of millions of user profiles and payment flows. Strong problem solver (CodeChef 5-star, Codeforces Specialist, 2,000+ problems).
     \end{onecolentry}
 
     \section{Technical Skills}
     \begin{onecolentry}
-        \textbf{Languages:} Go (Golang), TypeScript, JavaScript, SQL, C++, Python
+        \textbf{Languages:} Go (Golang), C++, Python, TypeScript, JavaScript, SQL
     \end{onecolentry}
     \begin{onecolentry}
-        \textbf{Backend:} Node.js, Gin, Temporal, Microservices, REST, Event-Driven, Offline-First Sync, LLM Integration, Idempotency
+        \textbf{Distributed Systems:} Microservices, Event-Driven, Job Queues, Concurrency, Idempotency, Data Consistency, Fault Tolerance, REST, Gin
     \end{onecolentry}
     \begin{onecolentry}
-        \textbf{Data \& Infra:} PostgreSQL, MySQL, MongoDB, Redis, BigQuery, AWS (SQS, Lambda, EC2), GCP, Kubernetes, Docker
+        \textbf{Data \& Cloud:} PostgreSQL, MySQL, MongoDB, Redis, BigQuery, GCP, AWS (SQS, Lambda, EC2), Docker, Kubernetes, Prometheus, Grafana, Jenkins CI/CD
     \end{onecolentry}
-     \begin{onecolentry}
-        \textbf{Frontend \& Tools:} React, Next.js, React Native (Expo), Git, Jenkins, JIRA, Incident Management \& RCA
+    \begin{onecolentry}
+        \textbf{AI \& Engineering:} LLM Agents \& Tool Calling, LLM-as-Judge, Design Docs, Code Review, Testing, On-Call \& RCA
     \end{onecolentry}
 
     \section{Experience}
@@ -158,17 +158,15 @@
     \vspace{0.05 cm}
     \begin{onecolentry}
         \begin{highlights}
-            \item \textbf{Data Lifecycle \& Migration:} Managed database state optimization and background synchronization during a large-scale migration of millions of active profiles, leveraging idempotent batch routines to safeguard data consistency; recognized with the \textbf{\href{https://drive.google.com/file/d/1FOHJumoUjJBDf5vh6j29Qsov4uCIu1Ro/view?usp=sharing}{Power Player}} award.
-            \item \textbf{Payment Infrastructure Migration:} Spearheaded end-to-end modernization of mission-critical payment integration layers from legacy v1 to v2 microservices; enforced multi-tenant validations and transactional correctness to prevent downstream data drift.
-            \item \textbf{AI Studio Platform:} Built a multi-model AI generation backend supporting \textbf{19 models} and \textbf{1,500--2,000 generations per week} at a \textbf{93\% success rate}; developed a conversational assistant that provides generation-pipeline context and refines prompts, achieving \textbf{71\% creator acceptance} across \textbf{787 queries}; scaled monthly usage \textbf{2.4x} without re-architecture and enabled tracking of \textbf{\$20.6K} in AI spend.
-            % \item \textbf{Dynamic Routing \& Subscriptions:} Engineered an automated A/B experimentation routing engine using Node.js/Go to dynamically balance live transaction volumes across payment endpoints, ensuring absolute fault isolation and 100\% availability for subscription workflows.
-            \item \textbf{High-Throughput Architecture:} Designed and deployed distributed backend microservices handling millions of real-time platform events and concurrent user metadata streams with an emphasis on low-latency execution and high availability.
-            \item \textbf{Event-Driven Pipelines:} Built reliable event analytics infrastructure using an asynchronous Google BigQuery layer paired with a performance-tuned Redis/Go deduplication engine to ensure transaction integrity and schema isolation during peak traffic.
-            \item \textbf{Observability \& Fault Tolerance:} Championed runtime health monitoring and incident response, introducing fallback strategies, retries, and circuit breakers that reduced downtime and optimized target-system P99 latency by \textbf{60\%}.
-            \item \textbf{Authentication APIs:} Extended core authentication services to onboard a new application; built secure signup/login APIs and integrated OtpLess with automated fallback.
-            \item \textbf{Avatar Upload Performance:} Redesigned the user avatar upload flow with a Redis-backed CDN URL pool, reducing API latency and improving user onboarding.
-            \item \textbf{Event Tracking:} Standardized event tracking across distributed microservices by adding Android/iOS client identifiers for platform-specific analytics and debugging.
-            \item {Tech stack: \textbf{Node.js, TypeScript, Go, MySQL, PostgreSQL, MongoDB, Redis, Google BigQuery, GCP, RESTful APIs, Git}}
+            \item \textbf{AI Platform, Built from Scratch:} Designed and own ShareChat's in-house AI video/image generation platform in Go, integrating \textbf{30+ models from 7 vendors} behind one API; serves \textbf{500--600 generations/day} at \textbf{95\% success}, scaled usage \textbf{2.4x} without re-architecture, and meters \textbf{\$2.7K+/week} of AI spend.
+            \item \textbf{Distributed Job Pipeline:} Postgres-backed job queue (SKIP LOCKED) with bounded concurrency, backoff retries, \textbf{28} classified failure codes, a stalled-job reaper, and idempotency keys; monitored with \textbf{57} Prometheus metrics.
+            \item \textbf{LLM Agent with Guardrails:} Built a tool-calling agent (Claude, Gemini) with \textbf{19 tools} that proposes cost-estimated jobs for human approval and verifies outputs with a vision-LLM judge, bounded by step limits and spend caps; streamed chat with context compaction at \textbf{175K tokens} and prompt caching. Reached \textbf{71\%} acceptance over \textbf{787} queries.
+            \item \textbf{Large-Scale Data Migration:} Migrated \textbf{millions of active user profiles} with idempotent batch routines and background sync, keeping data consistent through the cutover; won the \textbf{\href{https://drive.google.com/file/d/1FOHJumoUjJBDf5vh6j29Qsov4uCIu1Ro/view?usp=sharing}{Power Player}} award.
+            \item \textbf{Payment Integration Migration:} Led migration of mission-critical payment integrations from legacy v1 to v2 microservices; enforced multi-tenant validations and transactional correctness to prevent data drift.
+            \item \textbf{Fault Tolerance \& On-Call:} Introduced fallbacks, retries, and circuit breakers; led incident response and RCAs, cutting target-system \textbf{P99 latency by 60\%}.
+            \item \textbf{High-Throughput Event Pipelines:} Built microservices handling \textbf{millions of real-time platform events}, with async BigQuery analytics and a \textbf{Redis/Go deduplication engine} keeping data accurate during peak traffic.
+            \item \textbf{Identity \& Auth APIs:} Extended core auth for a new app launch; built signup/login APIs with OtpLess fallback.
+            \item {Tech stack: \textbf{Go, Node.js, TypeScript, PostgreSQL, MySQL, MongoDB, Redis, BigQuery, Claude/Gemini APIs, GCP}}
         \end{highlights}
     \end{onecolentry}
     
@@ -180,10 +178,10 @@
     \vspace{0.05 cm}
     \begin{onecolentry}
         \begin{highlights}
-            \item \textbf{Database Tuning:} Cut MongoDB aggregation latency by \textbf{95\%} (58s to 3s) via query optimization and indexing.
-            \item \textbf{Notifications:} Built a school-wide notification engine on \textbf{Amazon SQS}, offloading background work from API servers.
-            \item \textbf{Fees Reporting:} Built Fees-module reporting APIs with tuned SQL in Node.js, plus React/Next.js integrations.
-            \item {Tech stack: \textbf{Node.js, TypeScript, React, Next.js, AWS, Amazon SQS, SQL, MongoDB, Git, JIRA}}
+            \item \textbf{Database Performance:} Cut MongoDB aggregation latency by \textbf{95\%} (58s to 3s) via query optimization and indexing.
+            \item \textbf{Async Processing on AWS:} Built a school-wide notification engine on \textbf{Amazon SQS}, offloading API servers.
+            \item \textbf{Reporting APIs:} Built Fees-module reporting APIs with tuned SQL in Node.js, plus React/Next.js integrations.
+            \item {Tech stack: \textbf{Node.js, TypeScript, AWS (SQS), SQL, MongoDB, React, Next.js, Git}}
         \end{highlights}
     \end{onecolentry}
 
@@ -194,10 +192,10 @@
     \vspace{0.05 cm}
     \begin{onecolentry}
         \begin{highlights}
-            \item \textbf{Go Backend:} Built a Gin REST + sync API on MongoDB Atlas with passwordless OTP auth, refresh-token rotation with reuse detection, server-enforced owner/viewer access control, rate limiting, Wire DI, and race-tested CI.
-            \item \textbf{Offline-First Sync:} Expo/React Native app writes to SQLite first and syncs through a queue with stable operation IDs; idempotent push/pull with optimistic versions, conflict detection, last-write-wins daily logs, and tombstones.
-            \item \textbf{AI Companion \& Workers:} Served the ``Bloomy'' chat through a Go worker that leases queued turns from MongoDB with retries and calls an LLM (Groq), plus daily account-purge jobs; deployed on GCP via tag-based releases.
-            \item {Tech stack: \textbf{Go, Gin, MongoDB Atlas, TypeScript, Expo / React Native, SQLite, GCP}}
+            \item \textbf{Sync \& Consistency:} Designed an offline-first sync protocol: SQLite-first writes, a queue with stable operation IDs, idempotent push/pull with optimistic versioning, conflict detection, last-write-wins merges, and tombstones for deletes.
+            \item \textbf{Go Backend:} Built a Gin REST + sync API on MongoDB Atlas with passwordless OTP auth, refresh-token rotation with reuse detection, server-enforced access control, rate limiting, Wire DI, and race-tested CI.
+            \item \textbf{Workers on GCP:} Go worker leases queued jobs from MongoDB with retries to serve LLM chat (Groq) and run daily account-purge jobs; deployed on GCP via Docker and tag-based releases.
+            \item {Tech stack: \textbf{Go, Gin, MongoDB Atlas, SQLite, Docker, GCP, TypeScript, Expo / React Native}}
         \end{highlights}
     \end{onecolentry}
 

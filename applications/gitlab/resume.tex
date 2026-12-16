@@ -1,0 +1,216 @@
+\documentclass[11pt, letterpaper]{extarticle}
+
+% Packages:
+\usepackage[
+    ignoreheadfoot, 
+    top=4 mm,
+    bottom=4 mm,
+    left=5.5 mm,
+    right=5.5 mm,
+    footskip=0 mm, 
+]{geometry} 
+\usepackage{titlesec} 
+\usepackage{ragged2e}
+\usepackage[none]{hyphenat}
+\usepackage{tabularx} 
+\usepackage{array} 
+\usepackage[dvipsnames]{xcolor} 
+\definecolor{primaryColor}{RGB}{0, 0, 0} 
+\usepackage{enumitem} 
+\usepackage{fontawesome5} 
+\usepackage{amsmath} 
+\usepackage[
+    pdftitle={Aman Kumar Resume - GitLab Backend Engineer},
+    pdfauthor={Aman Kumar},
+    pdfcreator={LaTeX with RenderCV},
+    colorlinks=true,
+    urlcolor=primaryColor
+]{hyperref} 
+\usepackage[pscoord]{eso-pic} 
+\usepackage{calc} 
+\usepackage{bookmark} 
+\usepackage{changepage} 
+\usepackage{paracol} 
+\usepackage{ifthen} 
+\usepackage{needspace} 
+\usepackage{iftex} 
+
+% Ensure that generate pdf is machine readable/ATS parsable:
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    \usepackage[T1]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+\fi
+
+\usepackage{charter}
+
+% Settings:
+\justifying
+\AtBeginEnvironment{adjustwidth}{\partopsep0pt} 
+\pagestyle{empty} 
+\setcounter{secnumdepth}{0} 
+\setlength{\parindent}{0pt} 
+\setlength{\emergencystretch}{4em}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\setlength{\topskip}{0pt} 
+\setlength{\columnsep}{0.15cm} 
+\pagenumbering{gobble} 
+\linespread{0.98}
+
+\titleformat{\section}{\needspace{2\baselineskip}\bfseries\normalsize}{}{0pt}{}[\vspace{0.5pt}\titlerule]
+
+\titlespacing{\section}{-1pt}{0.08 cm}{0.05 cm}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\small$\bullet$}}$} 
+\newenvironment{highlights}{
+    \begin{itemize}[
+        topsep=0.01 cm,
+        parsep=0pt,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=0 cm + 10pt
+    ]
+}{
+    \end{itemize}
+} 
+
+\newenvironment{onecolentry}{
+    \begin{adjustwidth}{0 cm + 0.00001 cm}{0 cm + 0.00001 cm}
+}{
+    \end{adjustwidth}
+} 
+
+\newenvironment{twocolentry}[2][]{
+    \onecolentry
+    \def\secondColumn{#2}
+    \setcolumnwidth{\fill, 4.5 cm}
+    \begin{paracol}{2}
+}{
+    \switchcolumn \raggedleft \secondColumn
+    \end{paracol}
+    \endonecolentry
+} 
+
+\newenvironment{header}{
+    \setlength{\topsep}{0pt}\par\kern\topsep\centering\linespread{1.05}
+}{
+    \par\kern\topsep
+} 
+
+\let\hrefWithoutArrow\href
+
+\begin{document}
+    \newcommand{\AND}{\unskip
+        \cleaders\copy\ANDbox\hskip\wd\ANDbox
+        \ignorespaces
+    }
+    \newsavebox\ANDbox
+    \sbox\ANDbox{$|$}
+
+    \begin{header}
+        \fontsize{22 pt}{22 pt}\selectfont Aman Kumar
+
+        \vspace{1 pt}
+        \normalsize
+        \mbox{\hrefWithoutArrow{tel:+918218276462}{\faPhone\hspace{0.2em}+91 8218276462}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{mailto:amankumar15m01@gmail.com}{\faEnvelope\hspace{0.2em}amankumar15m01@gmail.com}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{https://www.linkedin.com/in/aman-kumar-99b4b21a0/}{\faLinkedin\hspace{0.2em}Aman Kumar}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{https://github.com/amankumar-2001}{\faGithub\hspace{0.2em}amankumar-2001}}%
+    \end{header}
+
+    \vspace{-0.2 cm}
+
+    \section{Summary}
+    \begin{onecolentry}
+        \textbf{Backend Engineer} with 2.5+ years of experience owning production backend features end-to-end in \textbf{Go} and \textbf{Node.js/TypeScript}, from clarifying the problem through design, shipping, and operating them in production. Built APIs, background jobs, PostgreSQL job queues, and event-driven pipelines with a focus on reliability, security, and performance. Built an AI generation platform and a tool-calling LLM agent from scratch; comfortable learning new stacks quickly.
+    \end{onecolentry}
+
+    \section{Technical Skills}
+    \begin{onecolentry}
+        \textbf{Languages:} Go (Golang), TypeScript, JavaScript, SQL, C++, Python
+    \end{onecolentry}
+    \begin{onecolentry}
+        \textbf{Backend:} REST APIs, Background Jobs \& Queues, Concurrency, Event-Driven Workflows, Microservices, Idempotency, Node.js, Gin, Temporal, LLM Agents
+    \end{onecolentry}
+    \begin{onecolentry}
+        \textbf{Data \& Infra:} PostgreSQL, MySQL, MongoDB, Redis, BigQuery, Docker, Kubernetes, CI/CD (Jenkins), GCP, AWS (SQS, Lambda, EC2)
+    \end{onecolentry}
+     \begin{onecolentry}
+        \textbf{Operations \& Tools:} Observability, Incident Response \& RCA, Query Optimization \& Indexing, Git, React, Next.js, React Native (Expo)
+    \end{onecolentry}
+
+    \section{Experience}
+    \begin{twocolentry}{April 2025 - Present} 
+    \textbf{SDE-1}, \href{https://www.linkedin.com/company/sharechat/}{ShareChat} -- Bengaluru, Karnataka
+    \end{twocolentry}
+    \vspace{0.05 cm}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item \textbf{AI Studio Platform (Go):} Owned ShareChat's multi-model AI video/image generation backend from design to production, integrating \textbf{30+ models across 7 vendors}; serves \textbf{500--600 generations per day} at a \textbf{95\% success rate}, scaled usage \textbf{2.4x} without re-architecture, and tracks \textbf{\$2.7K+/week} of AI spend per model and project.
+            \item \textbf{Background Jobs \& Queues:} Built a PostgreSQL job queue (SKIP LOCKED) with bounded concurrency, backoff retries, \textbf{28} typed failure codes, a stalled-job reaper, and idempotency keys so jobs are safe to retry; added per-call cost logging and streamed LLM responses.
+            \item \textbf{Observability \& Reliability:} Added fallbacks, retries, and circuit breakers, and led incident response and RCA, cutting target-system P99 latency by \textbf{60\%}.
+            \item \textbf{Agentic Assistant:} Built a tool-calling LLM agent (Claude, Gemini) with \textbf{19 tools}, kept safe by step limits, spend caps, creator approval before paid actions, and a vision-LLM output check; reached \textbf{71\%} creator acceptance across \textbf{787} queries.
+            \item \textbf{Data Migration:} Migrated millions of user profiles with idempotent batch routines and background sync to keep data consistent; won the \textbf{\href{https://drive.google.com/file/d/1FOHJumoUjJBDf5vh6j29Qsov4uCIu1Ro/view?usp=sharing}{Power Player}} award.
+            \item \textbf{Payment Integration Migration:} Led migration of mission-critical payment integrations from legacy v1 to v2 microservices; enforced multi-tenant validations and transactional correctness to prevent data drift.
+            % \item \textbf{Dynamic Routing \& Subscriptions:} Engineered an automated A/B experimentation routing engine using Node.js/Go to dynamically balance live transaction volumes across payment endpoints, ensuring absolute fault isolation and 100\% availability for subscription workflows.
+            \item \textbf{Secure Authentication APIs:} Extended core auth services to onboard a new application; built signup/login APIs and integrated OtpLess with automated fallback.
+            \item \textbf{Event-Driven Pipelines:} Built event analytics on an asynchronous BigQuery layer with a Redis/Go deduplication engine, keeping data accurate during peak traffic across microservices handling millions of real-time events.
+            \item {Tech stack: \textbf{Node.js, TypeScript, Go, MySQL, PostgreSQL, MongoDB, Redis, BigQuery, Claude/Gemini APIs, GCP}}
+        \end{highlights}
+    \end{onecolentry}
+    
+    \vspace{0.05 cm}
+
+    \begin{twocolentry}{April 2024 – April 2025}
+    \textbf{SDE-1}, \href{https://www.linkedin.com/company/uolo/}{Uolo} -- Gurugram, Haryana
+    \end{twocolentry}
+    \vspace{0.05 cm}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item \textbf{Database Tuning:} Cut MongoDB aggregation latency by \textbf{95\%} (58s to 3s) via query optimization and indexing.
+            \item \textbf{Notifications:} Built a school-wide notification engine on \textbf{Amazon SQS}, offloading background work from API servers.
+            \item \textbf{Fees Reporting:} Built Fees-module reporting APIs with tuned SQL in Node.js, plus React/Next.js integrations.
+            \item {Tech stack: \textbf{Node.js, TypeScript, React, Next.js, AWS, Amazon SQS, SQL, MongoDB, Git, JIRA}}
+        \end{highlights}
+    \end{onecolentry}
+
+    \section{Projects}
+    \begin{twocolentry}{Oct 2026 – Present}
+    \textbf{\href{https://github.com/BloomHealthApp}{Bloom Health}} -- Offline-first habit tracker with AI chat \textbar{} \href{https://github.com/BloomHealthApp}{github.com/BloomHealthApp}
+    \end{twocolentry}
+    \vspace{0.05 cm}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item \textbf{Go Backend:} Built a Gin REST + sync API on MongoDB Atlas with passwordless OTP auth, refresh-token rotation with reuse detection, server-enforced owner/viewer access control, rate limiting, Wire DI, and race-tested CI.
+            \item \textbf{Offline-First Sync:} Expo/React Native app writes to SQLite first and syncs through a queue with stable operation IDs; idempotent push/pull with optimistic versions, conflict detection, last-write-wins daily logs, and tombstones.
+            \item \textbf{AI Companion \& Workers:} Served the ``Bloomy'' chat through a Go worker that leases queued turns from MongoDB with retries and calls an LLM (Groq), plus daily account-purge jobs; deployed on GCP via tag-based releases.
+            \item {Tech stack: \textbf{Go, Gin, MongoDB Atlas, TypeScript, Expo / React Native, SQLite, GCP}}
+        \end{highlights}
+    \end{onecolentry}
+
+    \section{Education}
+    \begin{twocolentry}{Oct 2020 – May 2024}
+    \textbf{B.Tech, Information Technology}, IET Lucknow -- GPA 8.5/10
+    \end{twocolentry}
+
+    \section{Achievements}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item \textbf{Competitive Coding:} Ranked \textbf{88th of 90,000+} in \href{https://drive.google.com/file/d/1Uq0hlzBOx3fmnQFqw7mXnZ5fT-cV4JKc/view}{\underline{IICC}} (AICTE); \href{https://leetcode.com/apcode15/}{\underline{LeetCode}} 1820 (top 7.6\%); \href{https://codeforces.com/profile/apcode15}{\underline{Codeforces}} Specialist.
+            \item \textbf{Problem Solving:} Ranked 14th in Scaler CodeDrift October 1.0; \href{https://www.codechef.com/users/apcode15}{\underline{CodeChef}} 5-star (peak rating: 2047); solved 2,000+ algorithmic problems.
+        \end{highlights}
+    \end{onecolentry}
+
+\end{document}
